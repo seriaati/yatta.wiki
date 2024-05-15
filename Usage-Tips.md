@@ -16,26 +16,14 @@ await api.close()
 ## Finding Model's Attributes
 If you're using an IDE like pycharm or VSCode, you can `alt + left click` on a variable and it will lead you the source code of the wrapper, from there you can see the model's docstring.
 ```py
-class ArtifactSet(BaseModel):
-    """
-    Represents an artifact set.
+class BookSeries(BaseModel):
+    """Represents a series of books.
 
-    Attributes
-    ----------
-    id: :class:`int`
-        The artifact set's ID.
-    name: :class:`str`
-        The artifact set's name.
-    rarity_list: List[:class:`int`]
-        Obtainable rarities of the artifact set.
-    affix_list: List[:class:`str`]
-        The artifact set's set effect list.
-    icon: :class:`str`
-        The artifact set's icon.
-    route: :class:`str`
-        The artifact set's route.
-    sort_order: :class:`int`
-        The artifact set's sort order.
+    Attributes:
+        id (int): The ID of the series.
+        name (str): The name of the series.
+        story (str): The story of the series.
+        image_list (list[str]): A list of image URLs.
     """
 ```
 
